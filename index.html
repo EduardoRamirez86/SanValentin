@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Una experiencia especial para el 14 de Febrero">
+    <meta name="theme-color" content="#050508">
+
+    <title>Feliz 14 de Febrero | A Timeless Moment</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background" aria-hidden="true">
+        <div class="stars"></div>
+        <div class="orbs"></div>
+        <div class="aurora"></div>
+    </div>
+
+    <div id="particles-js" class="petals-container" aria-hidden="true"></div>
+    <div class="floating-lights" aria-hidden="true"></div>
+    <div class="sparkles-container" aria-hidden="true"></div>
+    <div class="flying-star-container" aria-hidden="true">
+        <div class="comet"></div>
+    </div>
+
+    <main class="container">
+        <div class="content-wrapper">
+            <div class="decorative-line top" aria-hidden="true"></div>
+
+            <article class="content">
+                <div class="glow-container">
+                    <h1 class="titulo-principal">Feliz 14 de Febrero</h1>
+                </div>
+
+                <div class="separador" aria-hidden="true"></div>
+
+                <div class="heart-section">
+                    <button class="heart-trigger" type="button" aria-label="Abrir carta sorpresa">
+                        <svg class="corazon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ff1493;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#ff69b4;stop-opacity:1" />
+                                </linearGradient>
+                                <filter id="glow">
+                                    <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+                                    <feMerge>
+                                        <feMergeNode in="coloredBlur"/>
+                                        <feMergeNode in="SourceGraphic"/>
+                                    </feMerge>
+                                </filter>
+                            </defs>
+                            <path d="M50 88.9L16.7 55.6C7.2 46.1 7.2 30.9 16.7 21.4s24.7-9.5 33.3 0l0 0 0 0c8.6-9.5 23.8-9.5 33.3 0s9.5 24.7 0 34.2L50 88.9z"
+                                  fill="url(#heartGradient)"
+                                  filter="url(#glow)" />
+                        </svg>
+                    </button>
+                    <p class="heart-hint">Tócalo para ver una carta</p>
+                </div>
+
+                <div class="mensaje-container">
+                    <p class="mensaje">
+                        Te amo
+                        <span class="estrella-fija" aria-hidden="true"></span>
+                    </p>
+                </div>
+            </article>
+
+            <div class="decorative-line bottom" aria-hidden="true"></div>
+        </div>
+    </main>
+
+    <aside class="love-note" aria-hidden="true">
+        <div class="love-note-shell">
+            <header class="love-note-header">
+                <p class="love-note-date">14 de febrero</p>
+                <p class="love-note-title">Carta para Estrellita</p>
+            </header>
+
+            <div class="love-note-body">
+                <p class="love-note-text" id="loveNoteText" aria-live="polite"></p>
+            </div>
+
+            <footer class="love-note-footer">
+                <p class="love-note-sign">Con todo mi amor</p>
+                <div class="love-note-actions">
+                    <button class="love-note-next" type="button">Otro mensaje</button>
+                    <button class="love-note-close" type="button">Cerrar</button>
+                </div>
+            </footer>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
